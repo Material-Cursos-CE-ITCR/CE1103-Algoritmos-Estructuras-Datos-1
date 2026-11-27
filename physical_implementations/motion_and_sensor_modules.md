@@ -791,7 +791,7 @@ class Program {
 - Stepper motors with the same L9110 driver.
 
 ## References
-
+- dual motor driver with L9110 implementation: <https://crcibernetica.com/hg7881-l9110-dual-motor-driver/>
 - MG90S datasheet: <https://www.tinytronics.nl/product_files/000263_Data_Sheet_of_MG90S_Analog_Servo_Motor.pdf>
 - L9110 pinout and truth table: <https://components101.com/ics/l9110-bi-directional-motor-driver>
 - DG01D motor (SparkFun): <https://www.sparkfun.com/products/13302>
