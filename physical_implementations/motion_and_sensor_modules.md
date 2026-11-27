@@ -779,8 +779,6 @@ class Program {
 }
 ```
 
-> Just like in the workshop, this maps nicely to OOP in C#: an interface for sensors (`ISensor`), another one for actuators (`IActuator`), and classes like `LineSensor`, `SpeedSensor`, `Servo` and `DriveMotors` that each send their own commands.
-
 ---
 
 ## To do in future versions (ideas)
